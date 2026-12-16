@@ -1,2 +1,2 @@
-# genre-classifier
-A machine learning project on predicting song's genre.
+# music-genre-classifier
+A machine learning project on predicting music genre of a song.
