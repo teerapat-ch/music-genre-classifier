@@ -1,0 +1,17 @@
+# environment
+.venv/
+
+# data และ model (ใหญ่ และสร้างใหม่ได้)
+data/
+models/*.joblib
+
+# python
+__pycache__/
+*.pyc
+
+# jupyter
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+.vscode/
