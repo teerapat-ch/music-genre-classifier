@@ -1,9 +1,8 @@
 # environment
 .venv/
 
-# data และ model (ใหญ่ และสร้างใหม่ได้)
+# data
 data/
-models/*.joblib
 
 # python
 __pycache__/
