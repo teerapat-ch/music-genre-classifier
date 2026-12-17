@@ -10,7 +10,7 @@ import streamlit as st
 from genre_classifier.predict import predict_genre
 
 st.set_page_config(page_title="Music Genre Classifier", page_icon="🎵")
-st.title("🎵 Music Genre Classifier")
+st.title("Music Genre Classifier")
 st.caption("Upload a song to predict its genre.")
 
 uploaded = st.file_uploader("Upload a song", type=["wav", "mp3", "ogg", "flac"])
